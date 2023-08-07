@@ -1,0 +1,1 @@
+[bursa osgb](https://www.halimasa.com.tr/bursa-osgb-firmalari)
