@@ -1,0 +1,1 @@
+[sağlık raporu](https://halimasa.com.tr/bursa-ise-giris-saglik-raporu)
