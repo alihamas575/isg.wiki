@@ -1,1 +1,1 @@
-İş sağlığı ve güvenliği kanunları
+[İş sağlığı ve güvenliği] kanunları
